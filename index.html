@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Dashboard</h1>
+
+    <button id="themeBtn">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<div class="container">
+
+    <div class="profile">
+        <h2>Khushbu Saini</h2>
+        <p>CSE Student</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Tasks</h3>
+            <p id="taskCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <p id="completedCount">0</p>
+        </div>
+
+    </div>
+
+    <div class="todo">
+
+        <h2>To-Do List</h2>
+
+        <input type="text"
+               id="taskInput"
+               placeholder="Enter Task">
+
+        <button onclick="addTask()">
+            Add
+        </button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
